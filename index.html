@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔐 เข้าสู่หน้าแห่งความรัก</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #8e44ad, #dcb0eb);
+            color: white;
+            text-align: center;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 80px;
+        }
+        input[type="password"] {
+            padding: 10px;
+            width: 70%;
+            border-radius: 6px;
+            border: none;
+            font-size: 18px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 18px;
+            border: none;
+            border-radius: 6px;
+            background: white;
+            color: #8e44ad;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        #message {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌸 ลองเปิดดูนะอ้วน </h1>
+    <input type="password" id="pass" placeholder="ใส่รหัสที่นี่">
+    <br>
+    <button onclick="checkPass()">ส่ง</button>
+    <div id="message"></div>
+
+    <script>
+        function checkPass() {
+            const pass = document.getElementById("pass").value;
+            const msg = document.getElementById("message");
+
+            if (pass === "123") {
+                msg.innerHTML = "✔️ รหัสถูกต้อง! กำลังพาไป... 💜";
+                setTimeout(function() {
+                    window.location = "page2.html"; // ไปหน้าสอง
+                }, 1800);
+            } else {
+                msg.innerHTML = "❌ รหัสไม่ถูกต้อง ลองใหม่อีกครั้ง 😉";
+            }
+        }
+    </script>
+
+</body>
+</html>
